@@ -17,7 +17,7 @@
   "dependencies": {
     "express": "^5.3.0",
     "helmet": "^8.3.0",
-    "mongoose": "^9.12.2",
+    "mongoose": "^9.13.4",
     "soap": "^1.14.0"
   },
   "devDependencies": {

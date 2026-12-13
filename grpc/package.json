@@ -20,7 +20,7 @@
     "@grpc/proto-loader": "^0.8.1",
     "express": "^5.3.0",
     "helmet": "^8.3.0",
-    "mongoose": "^9.12.2"
+    "mongoose": "^9.13.4"
   },
   "devDependencies": {
     "supertest": "^7.3.2"
